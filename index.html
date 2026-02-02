@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Happy Birthday</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+body{
+    margin:0;
+    height:100vh;
+    background:linear-gradient(to bottom,#ffd6e8,#fff5fa);
+    font-family:Georgia,serif;
+    overflow:hidden;
+}
+
+/* START */
+.start{
+    position:fixed;
+    inset:0;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background:linear-gradient(to bottom,#ffd6e8,#fff5fa);
+    z-index:100;
+    cursor:pointer;
+}
+.start h1{
+    color:#c9184a;
+    animation:pulse 2s infinite;
+}
+@keyframes pulse{
+    0%{opacity:.4}
+    50%{opacity:1}
+    100%{opacity:.4}
+}
+
+/* TITLE */
+.title{
+    position:absolute;
+    top:18px;
+    width:100%;
+    text-align:center;
+    font-size:30px;
+    color:#c9184a;
+    display:none;
+}
+
+/* MESSAGE */
+.body-message{
+    position:absolute;
+    top:75px;
+    left:50%;
+    transform:translateX(-50%);
+    width:90%;
+    max-width:680px;
+    text-align:center;
+    font-size:17px;
+    line-height:1.65;
+    color:#b5174f;
+    display:none;
+}
+.body-message .highlight{
+    margin-top:18px;
+    font-size:22px;
+    color:#c9184a;
+    font-weight:bold;
+}
+
+/* HEART TREE */
+.heart-tree{
+    position:absolute;
+    width:110px;
+    height:110px;
+    display:flex;
+    flex-wrap:wrap;
+    justify-content:center;
+    align-items:center;
+    animation:treeFloat 4s ease-in-out infinite;
+}
+.heart-tree span{
+    font-size:22px;
+    margin:-2px;
+}
+@keyframes treeFloat{
+    0%{transform:translateY(0)}
+    50%{transform:translateY(-6px)}
+    100%{transform:translateY(0)}
+}
+
+/* CORNER POSITIONS */
+.top-left{top:15px;left:15px;}
+.top-right{top:15px;right:15px;}
+.bottom-left{bottom:15px;left:15px;}
+.bottom-right{bottom:15px;right:15px;}
+
+/* CORNER NOTES */
+.corner-note{
+    position:absolute;
+    max-width:160px;
+    font-size:14px;
+    color:#b5174f;
+    text-align:center;
+    line-height:1.3;
+}
+
+/* note placements */
+.note-top-left{top:135px;left:15px;}
+.note-top-right{top:135px;right:15px;}
+.note-bottom-left{bottom:135px;left:15px;}
+.note-bottom-right{bottom:135px;right:15px;}
+
+/* TEDDY + KITKAT */
+.teddy-wrap{
+    position:absolute;
+    bottom:22px;
+    left:50%;
+    transform:translateX(-50%);
+    display:flex;
+    align-items:center;
+    gap:10px;
+}
+.teddy{font-size:64px;}
+.chocolate{
+    font-size:36px;
+    animation:chocoBounce 2.5s ease-in-out infinite;
+}
+@keyframes chocoBounce{
+    0%{transform:translateY(0)}
+    50%{transform:translateY(-6px)}
+    100%{transform:translateY(0)}
+}
+
+/* TINY HEART */
+.tiny-heart{
+    position:absolute;
+    top:-28px;
+    left:50%;
+    transform:translateX(-50%);
+    font-size:18px;
+    animation:heartFloat 2.5s ease-in-out infinite;
+}
+@keyframes heartFloat{
+    0%{transform:translateX(-50%) translateY(0)}
+    50%{transform:translateX(-50%) translateY(-8px)}
+    100%{transform:translateX(-50%) translateY(0)}
+}
+
+/* ROSES */
+.petal{
+    position:absolute;
+    font-size:20px;
+    animation:fall 10s linear infinite;
+}
+@keyframes fall{
+    from{transform:translateY(-10vh)}
+    to{transform:translateY(110vh)}
+}
+
+/* FLOATING HEARTS */
+.balloon{
+    position:absolute;
+    font-size:26px;
+    animation:floatUp 12s linear infinite;
+}
+@keyframes floatUp{
+    from{transform:translateY(110vh)}
+    to{transform:translateY(-20vh)}
+}
+
+/* FIREWORKS */
+.firework{
+    position:absolute;
+    font-size:26px;
+    animation:boom 2s ease-out forwards;
+}
+@keyframes boom{
+    from{transform:scale(0);opacity:1}
+    to{transform:scale(3);opacity:0}
+}
+</style>
+</head>
+
+<body>
+
+<div class="start" onclick="startAll()">
+    <h1>Tap to begin 💖</h1>
+</div>
+
+<div class="title" id="title">Happy Birthday ❤️</div>
+
+<div class="body-message" id="bodyMessage">
+    <p>Today isn’t just your birthday.</p>
+    <p>It’s the day the world got a little more beautiful.</p>
+
+    <p>You are not just someone special<br>
+    you are comfort, smile, peace, and magic in one soul.</p>
+
+    <p>Every laugh of yours stays in my mind longer than it should.<br>
+    Every silence with you still feels warm.</p>
+
+    <p>I don’t know what the future holds,<br>
+    but I know one thing for sure<br>
+    you matter to me more than words can explain.</p>
+
+    <p class="highlight">Happy Birthday, MAGGIE JI 🙃</p>
+</div>
+
+<!-- HEART TREES -->
+<div class="heart-tree top-left">
+    <span>💖</span><span>💖</span><span>💖</span>
+    <span>💖</span><span>💖</span><span>💖</span>
+    <span>💖</span><span>💖</span>
+</div>
+
+<div class="heart-tree top-right">
+    <span>💖</span><span>💖</span><span>💖</span>
+    <span>💖</span><span>💖</span><span>💖</span>
+    <span>💖</span><span>💖</span>
+</div>
+
+<div class="heart-tree bottom-left">
+    <span>💖</span><span>💖</span><span>💖</span>
+    <span>💖</span><span>💖</span><span>💖</span>
+    <span>💖</span><span>💖</span>
+</div>
+
+<div class="heart-tree bottom-right">
+    <span>💖</span><span>💖</span><span>💖</span>
+    <span>💖</span><span>💖</span><span>💖</span>
+    <span>💖</span><span>💖</span>
+</div>
+
+<!-- CORNER NOTES -->
+<div class="corner-note note-top-left">Chiki lover</div>
+<div class="corner-note note-top-right">Lady Singham</div>
+<div class="corner-note note-bottom-left">
+    a support system,<br>
+    a listener,<br>
+    caring & understanding
+</div>
+<div class="corner-note note-bottom-right">
+    a beautiful soul<br>
+    with the most beautiful smile
+</div>
+
+<!-- TEDDY + KITKAT -->
+<div class="teddy-wrap">
+    <div class="tiny-heart">💖</div>
+    <span class="teddy">🧸</span>
+    <span class="chocolate">🍫</span>
+</div>
+
+<script>
+function startAll(){
+    document.querySelector('.start').style.display='none';
+    document.getElementById('title').style.display='block';
+    document.getElementById('bodyMessage').style.display='block';
+
+    for(let i=0;i<25;i++){
+        let r=document.createElement('div');
+        r.className='petal';
+        r.innerHTML='🌹';
+        r.style.left=Math.random()*100+'vw';
+        r.style.animationDelay=Math.random()*5+'s';
+        document.body.appendChild(r);
+    }
+
+    for(let i=0;i<12;i++){
+        let b=document.createElement('div');
+        b.className='balloon';
+        b.innerHTML='💖';
+        b.style.left=Math.random()*100+'vw';
+        b.style.animationDelay=Math.random()*6+'s';
+        document.body.appendChild(b);
+    }
+
+    setTimeout(()=>{
+        for(let i=0;i<18;i++){
+            let f=document.createElement('div');
+            f.className='firework';
+            f.innerHTML='✨';
+            f.style.left=Math.random()*100+'vw';
+            f.style.top=Math.random()*50+'vh';
+            document.body.appendChild(f);
+        }
+    },6000);
+}
+</script>
+
+</body>
+</html>
